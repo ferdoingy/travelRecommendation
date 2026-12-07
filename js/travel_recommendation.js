@@ -11,7 +11,7 @@ function showTravelRecommendation()
 
     const search = searchInput.value.toLowerCase().trim();
 
-    var jsonUrl = "./travel_recommendation_api.json";
+    var jsonUrl = "./data/travel_recommendation_api.json";
 
     fetch(jsonUrl).then(response => response.json()).then(data =>
     {
@@ -95,4 +95,3 @@ function clearSearch()
 }
 
 clearButton.addEventListener("click", clearSearch);
-
